@@ -36,8 +36,8 @@
 
 <a href="#!"><img src="assets/neon/title-activity.svg" width="100%" alt="GitHub Activity" /></a>
 
-<a href="#!"><img src="https://github-readme-stats.vercel.app/api?username=Baldyl66&show_icons=true&hide_rank=true&hide_border=true&border_radius=18&bg_color=0A0814&title_color=FF2E88&icon_color=00E5FF&text_color=D9D4F2" height="165" alt="GitHub stats" /></a>
-<a href="#!"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baldyl66&layout=compact&langs_count=6&hide_border=true&border_radius=18&bg_color=0A0814&title_color=00E5FF&text_color=D9D4F2" height="165" alt="Top languages" /></a>
+<a href="#!"><img src="assets/neon/stats.svg" width="49%" alt="GitHub stats" /></a>
+<a href="#!"><img src="assets/neon/langs.svg" width="49%" alt="Top languages" /></a>
 
 <a href="#!"><img src="https://streak-stats.demolab.com?user=Baldyl66&hide_border=true&border_radius=18&background=0A0814&ring=FF2E88&fire=00E5FF&currStreakLabel=FF2E88&sideLabels=00E5FF&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=A9A3C7&stroke=2A1F45" alt="GitHub streak" /></a>
 
